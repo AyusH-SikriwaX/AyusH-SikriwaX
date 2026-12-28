@@ -1,16 +1,14 @@
-# Hi, I'm Vishwash Srivastava !!
+# Hi, I'm Ayush Sikriwal !!
 
 ### Software Developer | Information Science & Engineering @ NMIT
 
-I'm an engineering student passionate about software development, problem-solving and building practical applications.
-
-I enjoy working with Java, Python, databases and AI-powered applications.
+I'm an engineering student passionate about software development, Backend development and AI Automations.
+I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applications.
 
 - BE Information Science & Engineering, NMIT Bengaluru
-- Interested in Software Development and Full-Stack Engineering
-- Exploring AI, LLMs and Multi-Agent Systems
+- Interested in Backend Development and Full-Stack Engineering
+- Exploring AI, LLMs, Langchain, RAG, and Multi-Agent Systems
 - Building projects that solve real-world problems
-- Currently strengthening DSA, Java and SQL
 - Open to learning, collaboration and software development opportunities
 
 ---
