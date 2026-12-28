@@ -14,6 +14,6 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 ---
 ## 📄 Resume
 
-[![View Resume](https://img.shields.io/badge/Download-My_Resume-blue?style=for-the-badge&logo=adobeacrobatreader)](./Ayush_Sikriwal Resume.pdf)
+[![View Resume](https://img.shields.io/badge/Download-My_Resume-blue?style=for-the-badge&logo=adobeacrobatreader)](./Ayush_Sikriwal_Resume.pdf)
 
 ---
