@@ -12,11 +12,37 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 - Open to learning, collaboration and software development opportunities
 
 ---
+
 ## 📄 Resume
 
 [![View Resume](https://img.shields.io/badge/Download-My_Resume-blue?style=for-the-badge&logo=adobeacrobatreader)](./Ayush_Sikriwal_Resume.pdf)
 
+
 ---
+
+## 🐍 Contribution Snake
+
+<b>Disclaimer: Doesn't show the actual contributions.</b>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/prem0312/prem0312/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+</p>
+
+---
+
+<p align="center">
+  <b>Build with purpose. Engineer for reliability. Keep learning.</b>
+</p>
+
+
+<p align="center">
+  <a href="https://github.com/AyusH-SikriwaX">
+    <img src="https://img.shields.io/badge/Explore-My Projects-00FF88?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Explore Ayush" />
+  </a>
+</p>
+
+
+---
+
 ## Tech Stack
 
 ### Programming Languages
@@ -42,24 +68,6 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AyusH-SikriwaX
-/AyusH-SikriwaX
-/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
-</p>
 
 ---
 
-<p align="center">
-  <b>Build with purpose. Engineer for reliability. Keep learning.</b>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AyusH-SikriwaX">
-    <img src="https://img.shields.io/badge/Explore-Ayush-00FF88?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Explore Ayush" />
-  </a>
-</p>
