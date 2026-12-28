@@ -47,7 +47,9 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/prem0312/prem0312/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+  <img src="https://raw.githubusercontent.com/AyusH-SikriwaX
+/AyusH-SikriwaX
+/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
 </p>
 
 ---
@@ -57,7 +59,7 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 </p>
 
 <p align="center">
-  <a href="https://prem0312-myportfolio.prem03-dev.workers.dev">
-    <img src="https://img.shields.io/badge/Explore-PREM.OS-00FF88?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Explore PREM.OS" />
+  <a href="https://github.com/AyusH-SikriwaX">
+    <img src="https://img.shields.io/badge/Explore-Ayush-00FF88?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Explore Ayush" />
   </a>
 </p>
