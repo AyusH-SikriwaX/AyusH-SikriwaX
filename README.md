@@ -43,3 +43,21 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/prem0312/prem0312/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+</p>
+
+---
+
+<p align="center">
+  <b>Build with purpose. Engineer for reliability. Keep learning.</b>
+</p>
+
+<p align="center">
+  <a href="https://prem0312-myportfolio.prem03-dev.workers.dev">
+    <img src="https://img.shields.io/badge/Explore-PREM.OS-00FF88?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Explore PREM.OS" />
+  </a>
+</p>
