@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Vishwash Srivastava !!
 
-<!--
-**AyusH-SikriwaX/AyusH-SikriwaX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Information Science & Engineering @ NMIT
 
-Here are some ideas to get you started:
+I'm an engineering student passionate about software development, problem-solving and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with Java, Python, databases and AI-powered applications.
+
+- BE Information Science & Engineering, NMIT Bengaluru
+- Interested in Software Development and Full-Stack Engineering
+- Exploring AI, LLMs and Multi-Agent Systems
+- Building projects that solve real-world problems
+- Currently strengthening DSA, Java and SQL
+- Open to learning, collaboration and software development opportunities
+
+---
+## 📄 Resume
+
+[![View Resume](https://img.shields.io/badge/Download-My_Resume-blue?style=for-the-badge&logo=adobeacrobatreader)](./Vishwash_Srivastava_Resume.pdf)
+
+---
