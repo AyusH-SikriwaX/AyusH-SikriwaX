@@ -72,7 +72,7 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 
 ## Featured Projects
 
-### 1. EduSahayak - AI-Assisted Academic Assessment and Learning Platform
+### 1. 📚 EduSahayak - AI-Assisted Academic Assessment and Learning Platform
 
 An AI-powered educational platform designed to help educators and students analyse question papers, process academic documents, evaluate answers and create learning materials.
 
@@ -90,7 +90,7 @@ An AI-powered educational platform designed to help educators and students analy
 
 [Live Demo](https://edu-sahayak-xi.vercel.app)
 
-### 2. LeadPilot - AI-Powered Lead Intelligence & Sales Automation Platform
+### 2. 🌐 LeadPilot - AI-Powered Lead Intelligence & Sales Automation Platform
 
 LeadPilot is a backend-driven CRM and sales automation platform designed to streamline lead management, automate company research, evaluate prospect fit, and generate personalized sales outreach using AI.
 
@@ -106,7 +106,7 @@ LeadPilot is a backend-driven CRM and sales automation platform designed to stre
 
 [View Repository](https://github.com/AyusH-SikriwaX/leadpilot)
 
-### 3. Vault S3 - Distributed File Storage API
+### 3. 🔏 Vault S3 - Distributed File Storage API
 
 Designed as an educational, self-hosted clone of the core concepts behind Amazon S3, it implements advanced storage features including chunked storage, content-addressed deduplication, multi-node replication, and automatic failover.
 
