@@ -50,7 +50,6 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Frameworks & Development
@@ -77,13 +76,13 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 
 An AI-powered educational platform designed to help educators and students analyse question papers, process academic documents, evaluate answers and create learning materials.
 
-- AI-powered academic assistance and chat
-- AI quiz generation with up to 30 questions
-- OCR-based document and text extraction
-- Answer evaluation and OCR comparison
-- Bloom's Taxonomy-based learning analysis
-- PDF report generation
-- Read-only guest demo for exploring the platform
+- Built an AI-powered academic assistant for educators.
+- Implemented AI quiz generation (up to 30 questions).
+- Integrated OCR pipelines for extracting text from documents and handwritten answers.
+- Developed AI-based answer evaluation and comparison.
+- Integrated Revised Bloom’s Taxonomy for cognitive analysis.
+- Automated PDF report generation for assessment results and feedback.
+- Provided a read-only guest demo for exploring platform features.
 
 **Tech:** Python, FastAPI, Next.js, TypeScript, Groq API, Gemini API, OCR, Supabase
 
@@ -95,29 +94,33 @@ An AI-powered educational platform designed to help educators and students analy
 
 LeadPilot is a backend-driven CRM and sales automation platform designed to streamline lead management, automate company research, evaluate prospect fit, and generate personalized sales outreach using AI.
 
--
--
--
--
--
--
--
+- Built a modular CRM backend using FastAPI and PostgreSQL.
+- Implemented JWT authentication and Argon2 password hashing.
+- Designed database models using SQLAlchemy and Alembic.
+- Integrated Gemini API for AI-powered company research and sales outreach.
+- Developed ICP-based lead scoring and qualification.
+- Integrated W&B Weave for LLM evaluation and tracing.
+- Implemented asynchronous workflows using Celery and Redis.
 
 **Tech:** Python, FastAPI, JWT, Gemini API, PostgreSQL, Redis, Celery, BeautifulSoup4, W&B Weave (AI Evals)
+
+[View Repository](https://github.com/AyusH-SikriwaX/leadpilot)
 
 ### 3. Vault S3 - Distributed File Storage API
 
 Designed as an educational, self-hosted clone of the core concepts behind Amazon S3, it implements advanced storage features including chunked storage, content-addressed deduplication, multi-node replication, and automatic failover.
 
--
--
--
--
--
--
--
+- Built a distributed file storage system using Node.js and Express.js.
+- Implemented 1 MB chunked file storage and SHA-256 deduplication.
+- Developed multi-node replication using Bull and Redis.
+- Implemented automatic failover and node health monitoring.
+- Added file versioning and metadata management using PostgreSQL.
+- Implemented secure, time-limited download access.
+- Containerized services using Docker Compose and automated CI/CD with GitHub Actions.
 
 **Tech:** Node.js, Express.js, PostgreSQL, Redis, Bull, Docker, GitHub Actions, Multer
+
+[View Repository](https://github.com/AyusH-SikriwaX/leadpilot)
 
 ---
 
