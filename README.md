@@ -71,3 +71,35 @@ I enjoy working with Java, Python, C/C++, Go, databases, and AI-powered applicat
 
 ---
 
+## Featured Projects
+
+### 1. EduSahayak – AI-Assisted Academic Assessment and Learning Platform
+
+An AI-powered educational platform designed to help educators and students analyse question papers, process academic documents, evaluate answers and create learning materials.
+
+- AI-powered academic assistance and chat
+- AI quiz generation with up to 30 questions
+- OCR-based document and text extraction
+- Answer evaluation and OCR comparison
+- Bloom's Taxonomy-based learning analysis
+- PDF report generation
+- Read-only guest demo for exploring the platform
+
+**Tech:** Python, FastAPI, Next.js, TypeScript, Groq API, Gemini API, OCR, Supabase
+
+[View Repository](https://github.com/vishwash25/EduSahayak)
+
+[Live Demo](https://edu-sahayak-xi.vercel.app)
+
+
+---
+
+## Connect With Me
+
+[LinkedIn](www.linkedin.com/in/ayush-sikriwal)
+
+[GitHub](https://github.com/AyusH-SikriwaX)
+
+---
+
+learn, grow, and contribute. 🚀
